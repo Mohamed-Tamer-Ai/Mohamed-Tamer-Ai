@@ -39,17 +39,21 @@
 
 ## 👨‍💻 About Me
 
-I am a third-year **Computer Science & Artificial Intelligence** undergraduate at **Benha University (BFCAI)** (`2024 – 2028` · **Cumulative GPA: `3.63 / 4.00`**) with a strong foundation in **mathematics**, continuous learning, and building intelligent systems that turn raw data into real-world impact.
+I'm a third-year **Computer Science & Artificial Intelligence** undergraduate at **Benha University (BFCAI)** (`2024 – 2028` · **GPA: `3.63 / 4.00`**) driven by **mathematics**, continuous learning, and building intelligent systems that turn raw data into measurable real-world impact.
 
-- 🤖 **Industry Training:** Microsoft ML Engineer Trainee at **DEPI**, AI for Business Intern at **NTI**, and Data Science Virtual Intern at **Codomax** (`90.0% — Excellent A`)
-- 📊 **Leadership & Teaching:** Head of Data Analysis Track at **Science in Code (SIC)** & AI/Data Science Technical Instructor at **GDG On Campus**
-- 🎥 **CS & AI Educator:** Teaching **31+ lectures (`14.7K+` views)** on YouTube ([`@Mohamed-Tamer-AI`](https://www.youtube.com/@Mohamed-Tamer-AI)) across AI, Digital Image Processing, Database Systems, and System Analysis
-- 🏆 **Recognition:** Ranked **9th out of 1,048+ students (Top 1%)** in the GDG on Campus BNU ML program & built a **Clinical RAG pipeline** at the Creativa 40-Hour Intensive AI Hackathon
-- 🤝 **Mindset & Goal:** Driven by **curiosity, adaptability, and teamwork** — actively open to **Data Science, Machine Learning, and AI Internships** as well as impactful collaborations
+| Pillar | Highlights |
+|---|---|
+| 🎓 **Academic Focus** | B.Sc. in **Artificial Intelligence** (BFCAI) — grounded in math, algorithms, ML, and systems design |
+| 🚀 **Hands-On Experience** | **DEPI** (Microsoft ML Engineer), **NTI** (AI for Business), and **Codomax** (Data Science — `90.0% / A`) |
+| 📊 **Community & Teaching** | Track Head @ **Science in Code**, Instructor @ **GDG Benha**, & **31+ CS/AI lectures** (`14.7K+` views) on [YouTube](https://www.youtube.com/@Mohamed-Tamer-AI) |
+| 🏆 **Competitive Milestones** | **9th / 1,048+ (Top 1%)** in GDG BNU ML & **Creativa 40-Hr AI Hackathon** (Clinical RAG Pipeline) |
+| 🤝 **Looking For** | **Data Science, Machine Learning & AI Internships** and collaborative real-world AI projects |
 
-I enjoy owning the complete end-to-end Data & AI workflow:
+**My End-to-End Workflow:**
 
-> 🔄 **`Data → Cleaning → EDA → Visualization → Feature Engineering → Modeling → Deployment → Business Insight`**
+```text
+Raw Data ──▶ Cleaning & SQL ──▶ EDA & Statistics ──▶ BI Dashboards ──▶ ML / AI Modeling ──▶ Deployment ──▶ Business Insight
+```
 
 ---
 
