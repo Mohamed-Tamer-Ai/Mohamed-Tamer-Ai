@@ -39,15 +39,17 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 **B.Sc. in Computer Science & Artificial Intelligence** (AI Department) — **Benha University (BFCAI)** (`2024 – 2028` · **Cumulative GPA: `3.63 / 4.00`**)
-- 🤖 **Microsoft Machine Learning Engineer Trainee** at **DEPI** & **AI for Business Intern** at **NTI**
-- 📊 **Head of Data Analysis Track** at **Science in Code (SIC)** & **Technical Instructor (AI & Data Science)** at **GDG On Campus**
-- 🎥 **CS & AI Educator on YouTube** ([`@Mohamed-Tamer-AI`](https://www.youtube.com/@Mohamed-Tamer-AI)) — 31+ educational lectures across Artificial Intelligence, Digital Image Processing, Database Systems, and System Analysis (14.7K+ views)
-- 🏆 **Top 1% ML Achiever** — Ranked **9th out of 1,048+ students** in GDG on Campus BNU ML & completed the **Creativa 40-Hour AI Hackathon** (Clinical RAG Pipeline)
+I am a third-year **Computer Science & Artificial Intelligence** undergraduate at **Benha University (BFCAI)** (`2024 – 2028` · **Cumulative GPA: `3.63 / 4.00`**) with a strong foundation in **mathematics**, continuous learning, and building intelligent systems that turn raw data into real-world impact.
 
-I enjoy owning the complete end-to-end data & AI workflow:
+- 🤖 **Industry Training:** Microsoft ML Engineer Trainee at **DEPI**, AI for Business Intern at **NTI**, and Data Science Virtual Intern at **Codomax** (`90.0% — Excellent A`)
+- 📊 **Leadership & Teaching:** Head of Data Analysis Track at **Science in Code (SIC)** & AI/Data Science Technical Instructor at **GDG On Campus**
+- 🎥 **CS & AI Educator:** Teaching **31+ lectures (`14.7K+` views)** on YouTube ([`@Mohamed-Tamer-AI`](https://www.youtube.com/@Mohamed-Tamer-AI)) across AI, Digital Image Processing, Database Systems, and System Analysis
+- 🏆 **Recognition:** Ranked **9th out of 1,048+ students (Top 1%)** in the GDG on Campus BNU ML program & built a **Clinical RAG pipeline** at the Creativa 40-Hour Intensive AI Hackathon
+- 🤝 **Mindset & Goal:** Driven by **curiosity, adaptability, and teamwork** — actively open to **Data Science, Machine Learning, and AI Internships** as well as impactful collaborations
 
-**`Data → Cleaning → EDA → Visualization → Feature Engineering → Modeling → Deployment → Business Insight`**
+I enjoy owning the complete end-to-end Data & AI workflow:
+
+> 🔄 **`Data → Cleaning → EDA → Visualization → Feature Engineering → Modeling → Deployment → Business Insight`**
 
 ---
 
