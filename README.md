@@ -3,6 +3,7 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!-- HEADER                                                         -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
+<img src="![Uploading LinkedIn Cover Photo (4).gif…]()" alt="Mohamed Tamer Elsheikh Animated Banner" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=180&section=header&text=Mohamed%20Tamer%20Elsheikh&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=45" alt="Mohamed Tamer Elsheikh Header" />
 
