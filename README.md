@@ -532,6 +532,7 @@ Raw Data ──▶ Cleaning & SQL ──▶ EDA & Statistics ──▶ BI Dashbo
   <a href="https://mohamed-tamer-elsheikh.lovable.app/" rel="noopener"><img src="https://img.shields.io/badge/Portfolio-4CAF50?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.youtube.com/@Mohamed-Tamer-AI" rel="noopener"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://web.facebook.com/lemozczc123/" rel="noopener"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.instagram.com/__Mohamed__Tamer__/" rel="noopener"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="mailto:mohamadtamer2004@gmail.com" rel="noopener"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
