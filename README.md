@@ -52,7 +52,7 @@ I'm a third-year **Computer Science & Artificial Intelligence** undergraduate at
 **My End-to-End Workflow:**
 
 ```text
-Raw Data ──▶ Cleaning & SQL ──▶ EDA & Statistics ──▶ BI Dashboards ──▶ ML / AI Modeling ──▶ Deployment ──▶ Business Insight
+Raw Data ──▶ Cleaning & SQL ──▶ EDA & Statistics ──▶ BI Dashboards ──▶ ML / AI Modeling ──▶ Deployment ──▶ Business Insight & Documentation
 ```
 
 ---
